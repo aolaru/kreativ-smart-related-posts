@@ -8,13 +8,15 @@ Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Help readers discover related content based on shared taxonomy terms.
+Show related posts automatically and help readers discover more of your content.
 
 == Description ==
 
-Help readers discover more. Kreativ Smart Related Posts recommends published content that shares public taxonomy terms with the current item, with controls to fine-tune the result.
+Help readers find their next article with related content shown below your posts. Kreativ Smart Related Posts matches published content using shared categories, tags, or other public taxonomies. Choose how recommendations look and fine-tune what appears.
 
-It works out of the box with taxonomy-based related posts and can optionally use the WordPress AI Client to re-rank candidates for stronger semantic relevance.
+Recommendations can appear automatically on posts, or you can place them with a block or shortcode. AI is optional: matching works without an AI provider or API key. For additional semantic re-ranking, you can configure the WordPress AI Client.
+
+For automatic matches, publish at least two posts with a shared category or tag. If there are no matches, you can choose to show recent posts or posts by the same author instead.
 
 = Make recommendations your own =
 
@@ -72,7 +74,7 @@ Yes. Related results are cached with WordPress transients to reduce repeated dat
 Visitors receive taxonomy-based recommendations immediately. When enabled, AI ranking refreshes in the background through WP-Cron, and later visits use the cached AI results. Caching must be enabled for background AI ranking; with caching disabled, only taxonomy-based results are used. Sites with WP-Cron disabled need a server cron job to process scheduled WordPress events.
 
 = What happens when content has no shared taxonomy matches? =
-You can choose to show nothing, latest posts, or posts from the same author.
+By default, no recommendations are displayed. In the plugin settings, you can choose to show latest posts or posts from the same author instead. You can also pin recommendations manually.
 
 = Does the plugin create custom database tables? =
 No.
