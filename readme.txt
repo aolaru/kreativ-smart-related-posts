@@ -54,8 +54,9 @@ Optional AI re-ranking requires WordPress 7.0 or later, a configured WordPress A
 
 == Screenshots ==
 
-1. Pin or exclude related posts with the editor's per-post controls.
-2. Preview the related-posts block and customize its layout in the block editor. The preview uses example titles.
+1. Related posts displayed on a live Kreativ Font article using the grid layout.
+2. Pin or exclude related posts with the editor's per-post controls.
+3. Preview the related-posts block and customize its layout in the block editor. The preview uses example titles.
 
 == Frequently Asked Questions ==
 
